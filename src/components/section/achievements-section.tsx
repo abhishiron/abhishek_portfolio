@@ -6,8 +6,6 @@ import { Trophy } from "lucide-react";
 const BLUR_FADE_DELAY = 0.04;
 
 export function AchievementsSection() {
-  if (!DATA.achievements || DATA.achievements.length === 0) return null;
-
   return (
     <section id="achievements">
       <div className="flex min-h-0 flex-col gap-y-3">
